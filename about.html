@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reflikta Studios | About</title>
+  <meta name="description" content="Meet the people behind Reflikta Studios and our mission." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header>
+      <div class="navbar">
+        <a class="brand" href="index.html" aria-label="Reflikta Studios Home">
+          <div class="brand-badge" aria-hidden="true"></div>
+          <div>
+            <h1>Reflikta Studios</h1>
+            <span>Crafting worlds • creating legends</span>
+          </div>
+        </a>
+
+        <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="games.html">Games</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="stack">
+            <span class="kicker">About</span>
+            <h2>We’re a small team building big worlds</h2>
+            <p>Reflikta Studios is dedicated to creating immersive games that blend strong atmosphere, satisfying gameplay, and memorable stories.</p>
+          </div>
+        </div>
+
+        <div class="grid" style="grid-template-columns: repeat(12, 1fr);" data-reveal>
+          <div class="card pad" style="grid-column: span 7;">
+            <div class="badge">Our Mission</div>
+            <div style="height:10px"></div>
+            <p>
+              We aim to ship polished experiences that respect the player’s time: clean UI, clear goals, and mechanics that stay fun even after hours of play.
+              We prototype fast, test early, and improve with feedback.
+            </p>
+            <div style="height:14px"></div>
+            <div class="badge" style="border-color:rgba(124,92,255,.25); background: rgba(124,92,255,.10); color: rgba(234,240,255,.92);">
+              Core Values: Quality • Creativity • Community
+            </div>
+          </div>
+
+          <div class="card pad" style="grid-column: span 5;">
+            <div class="badge">Studio Highlights</div>
+            <div style="height:10px"></div>
+            <div class="stack">
+              <div class="card pad" style="background: rgba(255,255,255,.03); border-color: rgba(255,255,255,.06);">
+                <b style="color:var(--accent2);">Playtest-first</b>
+                <p style="margin-top:6px;">We validate game feel early so we don’t waste months on the wrong direction.</p>
+              </div>
+              <div class="card pad" style="background: rgba(255,255,255,.03); border-color: rgba(255,255,255,.06);">
+                <b style="color:var(--accent2);">Readable design</b>
+                <p style="margin-top:6px;">Clear UX, consistent visuals, and accessible controls.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="height:26px"></div>
+
+        <div class="section-head" data-reveal>
+          <div class="stack">
+            <span class="kicker">Team</span>
+            <h2>People behind the games</h2>
+          </div>
+        </div>
+
+        <div class="team" data-reveal>
+          <article class="card team-member">
+            <div class="avatar">
+              <img src="pictures/toph.jpg" alt="Christopher Beldia" />
+            </div>
+            <h3>Christopher Beldia</h3>
+            <div class="role">Founder</div>
+            <p style="margin-top:10px;">Leads the studio vision, game direction, and production decisions.</p>
+          </article>
+
+          <article class="card team-member">
+            <div class="avatar">
+              <img src="pictures" alt="Team Member" />
+            </div>
+            <h3>Open Role</h3>
+            <div class="role">Developer • Artist • Writer</div>
+            <p style="margin-top:10px;">Want to join? Send your portfolio and let’s build something awesome.</p>
+            <div style="height:10px"></div>
+            <a class="btn primary" href="contact.html">Apply / Collaborate</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+    <footer>
+      <div class="container footer-inner">
+        <p>&copy; 2026 Reflikta Studios. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="games.html">Explore Games</a>
+          <a href="blog.html">Updates</a>
+          <a href="contact.html">Collaborate</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+
+</body>
+</html>
