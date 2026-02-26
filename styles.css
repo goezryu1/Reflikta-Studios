@@ -1,7 +1,3 @@
-/* =========================================================
-   REFLIKTA STUDIOS — upgraded theme (dark + neon teal)
-   Drop-in replacement for your styles.css
-========================================================= */
 
 /* ---------- THEME ---------- */
 :root{
@@ -194,7 +190,7 @@ nav a.active{
 .hero-bg{
   position:absolute;
   inset:0;
-  background: url('pictures/background.gif') no-repeat center / cover;
+  background: url('background.gif') no-repeat center / cover;
   filter: saturate(1.05) contrast(1.08);
   transform: scale(1.03);
 }
